@@ -28,6 +28,16 @@ const doc = {
                 identifier: "andiakbar",
                 password: "12341234",
             },
+            RegisterRequest: {
+                fullName: "Fahri Afrizal",
+                username: "fahri17",
+                email: "fahri17@yopmail.com",
+                password: "1234512345",
+                confirmPassword: "1234512345",
+            },
+            ActivationRequest: {
+                code: "abcdef",
+            },
         },
     },
 };

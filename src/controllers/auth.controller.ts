@@ -45,6 +45,10 @@ export default {
     async register(req: Request, res: Response) {
         /**
          #swagger.tags = ['Auth']
+         #swagger.requestBody = {
+            required: true,
+            schema: {$ref: "#/components/schemas/RegisterRequest"}
+         }
          */
         const { fullName, username, email, password, confirmPassword } = req.body as unknown as TRegister;
 
@@ -162,6 +166,13 @@ export default {
     },
 
     async activation(req: Request, res: Response) {
+        /**
+         #swagger.tags = ['Auth']
+         #swagger.requestBody = {
+            required: true,
+            schema: {$ref: '#/components/schemas/ActivationRequest'}
+         }
+         */
         try {
             const { code } = req.body as { code: string };
 
